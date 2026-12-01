@@ -141,4 +141,5 @@ gcloud run deploy resq-agents `
 - Rate limits on Free Tier Gemini keys may require `gemini-3.5-flash-lite` when high-tier models hit daily request caps.
 #   a i - p o w e r e d - w e b s i t e  
  #   a i - p o w e r e d - w e b s i t e  
+ #   n e w - a i - p o w e r e d - w e b s i t e  
  
